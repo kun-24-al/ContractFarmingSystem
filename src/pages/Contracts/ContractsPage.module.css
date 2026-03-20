@@ -1,0 +1,153 @@
+.container {
+    padding: 24px;
+  }
+  
+  .title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    gap: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 24px;
+  }
+  
+  .navButton {
+    padding: 10px 16px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-weight: 500;
+    color: #6b7280;
+    border-bottom: 3px solid transparent;
+  }
+  
+  .navButton:hover {
+    color: #111827;
+  }
+  
+  .active {
+    color: #111827;
+    border-bottom: 3px solid #2563eb;
+  }
+  
+  /* Cards */
+  .contractList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .headerRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  
+  .status {
+    font-size: 12px;
+    font-weight: 600;
+    color: #2563eb;
+  }
+  
+  .row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+  
+  .contractId {
+    font-family: monospace;
+  }
+  
+  /* Actions */
+  .actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+  }
+  
+  .approve {
+    background: #16a34a;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+  }
+  
+  .reject {
+    background: #dc2626;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+  }
+  
+  .negotiate {
+    background: #2563eb;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+  }
+  
+  .emptyState {
+    padding: 40px;
+    text-align: center;
+    color: #6b7280;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  .cancel {
+    background-color: #f87171; /* red */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .dispute {
+    background-color: #facc15; /* yellow */
+    color: black;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .delivered {
+    background-color: #34d399; /* green */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .negotiate {
+    background-color: #60a5fa; /* blue */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
